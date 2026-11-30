@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Player(obj, e) {
+            console.log(`
+            Button Id: ${obj.id}\n
+            Button class Name: ${obj.className}\n
+            x Postion : ${e.clientX}\n
+            shift key: ${e.shiftKey}
+            `);
+            switch (obj.id) {
+                case "btnPlay": document.querySelector("p").innerHTML = "Playing";
+                    break;
+
+                case "btnPause": document.querySelector("p").innerHTML = "Pause";
+                    break;
+                case "btnStop": document.querySelector("p").innerHTML = "Stop";
+                    break;
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <button id="btnPlay" class="btn btn-primary" onclick="Player(this , event)">Play</button>
+    <button id="btnPause" class="btn btn-warning" onclick="Player(this , event)">Pause</button>
+    <button id="btnStop" class="btn btn-danger" onclick="Player(this , event)">Stop</button>
+    <p></p>
+    <!-- this contains all data related to current element like here for button (id,name,className,src,href,width) -->
+    <!-- event realted to current event like or The read-only Window property event returns the Event which is currently 
+       being handled by the site's code. Outside the context of an event handler, the value is always undefined. -->
+</body>
+
+</html>

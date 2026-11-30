@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        //eventlistner
+        // function bodyload(){
+        //     document.getElementById("btnInsert").addEventListener("click",(e) =>
+        // {
+        //     console.log(`
+        //      X position : ${e.clientX} \n
+        //      Button Id : ${e.target.id} \n
+        //      Class Name : ${e.target.className}
+        //     `);
+        // })
+        // }
+
+        //eventhandler
+        function Details(obj , e, ...args)//args is rest parameters
+        {
+            var [id, name, price]=args;
+            console.log(`
+            Button id: ${obj.id} \n
+            X : ${e.clientX} \n
+            Pro Id : ${id}\n
+            Name : ${name}\n
+            price:${price}
+            `);
+        }
+    </script>
+</head>
+<body>
+    <button id="btnDetails" onclick="Details(this, event,1, 'TV',45000)">Details</button>
+</body>
+
+
+<!-- <body onload="bodyload()">
+    <button id="btnInsert" class="btn btn-primary">Insert</button>
+
+</body> -->
+
+</html>

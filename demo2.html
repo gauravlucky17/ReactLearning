@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function bodyload() {
+            var name = "Gaurav";
+            document.getElementById("uname").value = name;
+            document.querySelector("p").innerHTML = `Hello! ${name}`;
+            var btn = document.createElement("button");
+            btn.textContent = "Delete";
+            document.querySelector("body").appendChild(btn);
+            btn.addEventListener("click", () => {
+                document.write("Deleted");// subscriber function
+            })
+            // btn.onclick = function () {
+            //     DeleteFunction();
+            // };
+            document.getElementById("btnUpdate").addEventListener("click", () => {
+                document.write("Updated");
+            })
+        }
+        function InsertClick() {
+            document.write("Inserted");
+        }
+        function DeleteFunction() {
+            alert("Delete button clicked");
+        }
+    </script>
+
+</head>
+
+<body onload="bodyload()">
+    <input type="text" id="uname">
+    <p></p>
+    <button onclick="InsertClick()">Insert</button>
+    <button id="btnUpdate">Update</button>
+    
+</body>
+
+</html>
