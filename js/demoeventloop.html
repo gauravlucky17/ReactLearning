@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function RunClick() {
+        //Macro
+        setTimeout(() => {
+          console.log("Macro Task");
+        }, 0)
+
+        let obj = new Promise((resolve) => {
+            resolve("Micro Task");
+        })
+        obj.then(function(response){
+            console.log(response);
+        })
+        //normal
+        console.log("Normal task");
+      }
+    </script>
+  </head>
+  <body>
+    <button onclick="RunClick()">Run</button>
+  </body>
+</html>
