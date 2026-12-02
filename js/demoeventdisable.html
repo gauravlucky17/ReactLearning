@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        document.oncontextmenu=function(){
+            alert('Right click disabled');
+            return false;
+        }
+    </script>
+</head>
+<body>
+    <dl>
+        <dt>Account Number  </dt>
+            <dd><input type="text"></dd>
+            <dt>Verify Account</dt>
+                <dd><input type="text" onpaste="return false"></dd>
+            
+       
+    </dl>
+</body>
+</html>
