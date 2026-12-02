@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const userLeft = false
+        const UserWatchingCatMeme = false
+        // function WatchTutorialCallbBack(callback, errorCallBack) {
+        //     if (userLeft) {
+        //         errorCallBack({
+        //             name: 'User Left',
+        //             message: ':('
+        //         })
+        //     } else if (UserWatchingCatMeme) {
+        //         errorCallBack({
+        //             name: 'User Watching Cat Meme',
+        //             message: 'WebDevSimplified < Cat'
+        //         })
+        //     } else {
+        //         callback('Thumps up and smile')
+        //     }
+        // }
+
+        // WatchTutorialCallbBack((message) => {
+        //     console.log('Success:' + message)
+        // }, (error) => {
+        //     console.log(error.name + '' + error.message)
+        // })
+
+        function WatchTutorialPromise() {
+            return new Promise((resolve, reject) => {
+                if (userLeft) {
+                    reject({
+                        name: 'User Left',
+                        message: ':('
+                    })
+                } else if (UserWatchingCatMeme) {
+                    reject({
+                        name: 'User Watching Cat Meme',
+                        message: 'WebDevSimplified < Cat'
+                    })
+                } else {
+                    resolve('Thumps up and this is promise')
+                }
+            })
+
+        }
+        WatchTutorialPromise().then((message) => {
+            console.log('Success:' + message)
+        }).catch((error) => {
+            console.log(error.name + '' + error.message)
+        })
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
+
